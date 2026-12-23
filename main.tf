@@ -44,3 +44,7 @@ resource "aws_instance" "tc_instance" {
     Name = "TC-triggered-instance"
   }
 }
+
+resource "aws_iam_user" "test_user_90" {
+    name = "test_user_90"
+ }
